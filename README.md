@@ -18,15 +18,15 @@ Une petite machine qui trie des objets toute seule selon leur couleur. Un objet 
 
 # Composants utilisés (model spécifique inclu) :
 
-*Composant - Modèle - Rôle*
-
-Microcontrôleur - Arduino Nano V3 - Cerveau du système 
-Capteur de présence - FC-51 (infrarouge) - Détecte l'objet 
-Capteur de couleur - GY-31 (TCS3200) - Identifie la couleur 
-Servomoteur - SG90 - Oriente la trappe 
-Moteur - TT à réducteur métal 90:1 - Entraîne le tapis 
-Driver moteur - L298N - Commande le moteur 
-Alimentation - 4 piles AA - Alimente moteur et servo 
+| Composant | Modèle | Rôle |
+|---|---|---|
+| Microcontrôleur | Arduino Nano V3 | Cerveau du système |
+| Capteur de présence | FC-51 (infrarouge) | Détecte l'objet |
+| Capteur de couleur | GY-31 (TCS3200) | Identifie la couleur |
+| Servomoteur | SG90 | Oriente la trappe |
+| Moteur | TT à réducteur métal 90:1 | Entraîne le tapis |
+| Driver moteur | L298N | Commande le moteur |
+| Alimentation | 4 piles AA | Alimente moteur et servo |
 
 # Partie mécanique : 
 Châssis en contreplaqué, tapis entraîné par une roue de 65 mm et un rouleau en tube PVC
