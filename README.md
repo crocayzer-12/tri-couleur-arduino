@@ -14,9 +14,9 @@ Une petite machine qui trie des objets toute seule selon leur couleur. Un objet 
 2. Décider : l'Arduino compare les valeurs mesurées et choisit le bac.
 3. Agir : le moteur arrête le tapis, puis un servomoteur oriente la trappe vers le bon bac.
 
-   *D'où système "intelligent"*
+*Le système est dit intelligent parce qu'il prend lui-même une décision à partir de mesures, sans intervention humaine.*
 
-# Composants utilisés (model spécifique inclu) :
+# Composants utilisés (modèles précis inclus) :
 
 | Composant | Modèle | Rôle |
 |---|---|---|
